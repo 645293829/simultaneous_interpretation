@@ -1,0 +1,37 @@
+
+# 项目依赖包清单
+# 实时会议同声传译演示程序
+#
+# 使用方法：
+# pip install -r requirements.txt
+# 或在虚拟环境中：
+# .venv\Scripts\pip install -r requirements.txt
+
+# gRPC 和 Protocol Buffers 相关
+grpcio==1.80.0
+grpcio-tools==1.80.0
+protobuf==6.33.6
+
+# WebSocket 通信
+websockets==16.0
+
+# 音频处理
+sounddevice==0.5.5
+soundfile==0.13.1
+PyAudio==0.2.14
+numpy==2.4.4
+
+# 其他必要包
+cffi==2.0.0
+typing_extensions==4.15.0
+
+# GUI framework
+customtkinter==5.2.2
+
+# Build executable
+pyinstaller==6.12.0
+
+
+# 后续删除
+pyttsx3==2.99
+scipy==1.17.1
